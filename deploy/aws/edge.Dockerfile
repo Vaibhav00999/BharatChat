@@ -1,4 +1,4 @@
-FROM nginx@sha256:72ba65eb42c10344912a84ff42408db7d34f2feb642204570ab8fc5ffd29f1d3
+FROM nginx@sha256:d7651a0bea498cc758e97b83fd83bfd43971169f4a5ef8009ccda1cec48813e7
 COPY deploy/aws/nginx.conf /etc/nginx/nginx.conf
 COPY frontend/build/web/ /usr/share/nginx/html/
 ENTRYPOINT ["nginx", "-g", "daemon off;"]
